@@ -71,6 +71,32 @@ Global Chat Suite is a lightweight peer-to-peer chat program that allows encrypt
 4. The program will start a server on the default port (9009).
 5. Use `/help` in the prompt to see commands.
 
+if using package
+
+Global Chat Suite — Easy Debian Installation
+
+Download the installer package
+
+wget -O globalchatsuite.deb "https://github.com/TatorInfinity/Global-Chat-Suite/releases/download/0.1/globalchatsuite0.1.deb"
+
+Install the package
+
+sudo dpkg -i globalchatsuite.deb
+
+Fix missing dependencies (if needed)
+
+sudo apt-get install -f
+
+Run the chat client
+
+globalchatsuite
+
+To uninstall, run sudo apt remove globalchatsuite
+
+The command globalchatsuite starts the app
+
+
+
 ---
 
 ## Technical Details
